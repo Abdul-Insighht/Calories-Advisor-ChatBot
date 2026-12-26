@@ -1,5 +1,9 @@
 # Calories Advisor — Multimodal Food Nutrition Assistant
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Gemini%20Vision-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+
+
 Streamlit web application using **Google Gemini Vision** to analyze uploaded meal photos, identify individual food items, and estimate per-item calorie and macronutrient breakdowns.
 
 ## Project Structure
